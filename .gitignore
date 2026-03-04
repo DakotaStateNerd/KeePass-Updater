@@ -1,0 +1,21 @@
+# Installer and binary files
+*.exe
+*.msi
+*.dll
+*.sys
+
+# Log files
+*.log
+*.txt
+
+# Temporary files
+*.tmp
+*.temp
+
+# Windows
+Thumbs.db
+.DS_Store
+
+# PowerShell
+*.ps1.bak
+*.psm1.bak
